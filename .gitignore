@@ -1,0 +1,19 @@
+# Compiled Java
+*.class
+*.jar
+
+# Compiled C++
+*.o
+*.out
+a.out
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build
+target/
