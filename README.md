@@ -11,13 +11,7 @@ javac topics/oops/Demo.java
 java -cp topics/oops Demo
 ```
 
-## How to compile a C++ file
-
-```bash
-g++ -std=c++17 dsa/arrays/singlenumber.cpp -o singlenumber && ./singlenumber
-```
-
-Requires JDK 17+ and g++ installed.
+Requires JDK 17+ installed.
 
 ---
 
@@ -51,20 +45,6 @@ Requires JDK 17+ and g++ installed.
 - Atomics and concurrent collections
 - Executor service
 - Fork/Join framework
-
----
-
-## DSA (C++)
-
-| Topic | Folder | Problems |
-|---|---|---|
-| Arrays | `dsa/arrays/` | Kadane's, Kth smallest, majority element (Moore's voting), median of two sorted arrays, move negatives, single number, sort 0-1-2 |
-| Binary Search | `dsa/binary-search/` | Peak element, number of subsequences |
-| Trees | `dsa/trees/` | Tree traversal |
-| Sorting | `dsa/sorting/` | Sorting demos |
-| Matrix | `dsa/matrix/` | Spiral traversal |
-
----
 
 ## Roadmap
 
