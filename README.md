@@ -11,7 +11,7 @@ javac topics/oops/Demo.java
 java -cp topics/oops Demo
 ```
 
-Requires JDK 17+ installed.
+Requires JDK 21+ installed.
 
 ---
 
