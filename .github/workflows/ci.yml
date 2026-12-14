@@ -12,7 +12,5 @@ jobs:
           java-version: '17'
       - name: Compile all Java files
         run: |
-          find . -name "*.java" -print0 | while IFS= read -r -d '' f; do
-            echo "Compiling $f"
-            javac "$f" || exit 1
-          done
+          find topics -name "*.java" > sources.txt
+          javac -cp topics @sources.txt
